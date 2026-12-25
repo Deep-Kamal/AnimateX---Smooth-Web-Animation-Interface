@@ -1,4 +1,4 @@
-# AnimateX - Smooth Web Animation Interface
+# AnimateX - Smooth Web Animation Interface 
   
 Welcome to the Animating Website project!
 
